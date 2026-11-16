@@ -49,7 +49,7 @@ const Research = () => {
             <a href={thesis.supervisor.url} target="_blank" rel="noopener noreferrer" className="text-link">
               {thesis.supervisor.name}
             </a>
-            , {thesis.supervisor.title}. Part of the {thesis.group}.
+            , {thesis.supervisor.title}.
           </p>
           <p>{thesis.summary}</p>
 
