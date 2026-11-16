@@ -23,9 +23,11 @@ const Projects = () => {
               <p className="project-sub">{featured.subtitle}</p>
             </div>
             <div className="link-row">
-              <a href={featured.live} target="_blank" rel="noopener noreferrer" className="btn btn-solid">
-                Visit live site <FiArrowUpRight />
-              </a>
+              {featured.live && (
+                <a href={featured.live} target="_blank" rel="noopener noreferrer" className="btn btn-solid">
+                  Visit live site <FiArrowUpRight />
+                </a>
+              )}
               <a href={featured.github} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">
                 <FiGithub /> Source
               </a>

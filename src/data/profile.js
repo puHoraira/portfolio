@@ -5,10 +5,10 @@ export const profile = {
   shortName: 'Abu Horaira',
   role: 'CSE undergraduate, University of Dhaka',
   tagline:
-    'I build full-stack software and research on-device AI for autonomous drones.',
+    'I build drones and research on-device AI that flies them, alongside full-stack software.',
   intro: [
-    'I am a final-year Computer Science & Engineering student at the University of Dhaka. Most of my work sits between two areas: practical software for real organisations, and AI that runs on small, resource-constrained hardware.',
-    'Right now I am working on my undergraduate thesis on an agentic AI framework that lets a drone carry out missions from natural-language commands, fully on-device.',
+    'I am a final-year Computer Science & Engineering student at the University of Dhaka. Most of my work sits between two areas: autonomous drones with AI that runs on small edge hardware, and practical software for real organisations.',
+    'Right now I am working on my undergraduate thesis on an agentic AI framework that lets a drone carry out missions from natural-language commands, fully on-device. I am a member of URAN (UAV Research and Autonomous Navigation), the research group of Dr. Mosaddek Hossain Kamal Tushar.',
   ],
   location: 'Dhaka, Bangladesh',
   email: 'mdabu-2021911202@cs.du.ac.bd',
@@ -26,7 +26,15 @@ export const thesis = {
     'An Edge-Deployable Agentic AI Framework for Multi-Domain Autonomous UAV Mission Execution with Task-Aware Dynamic LoRA Adaptation',
   summary:
     'An agentic AI system that turns natural-language commands into autonomous UAV missions. An on-device language model picks task-specific LoRA adapters on the fly, uses vision to understand the scene, plans the mission, and hands it to PX4-based flight control, all within the limits of embedded hardware.',
-  domains: ['Agriculture', 'Emergency response', 'Infrastructure inspection'],
+  domains: ['Agriculture', 'Emergency response', 'Surveillance'],
+  group: 'URAN (UAV Research and Autonomous Navigation) research group',
+  hardware: [
+    'Built a quadcopter on an S500 frame from scratch; flew it by RC, then from my own mobile app.',
+    'Added autonomous navigation with QGroundControl, then mission planning with the Gemini API.',
+    'Moved to a multi-domain local LLM on a Jetson Orin NX with PX4, and obstacle avoidance using an ESP32, ultrasonic sensors and an Arducam ToF camera.',
+    'Ran vision models on a Seeed Studio reCamera 2002 (64 GB) AI camera.',
+    'Currently building a 5 kg payload drone with camera, sensors and edge AI for surveillance and farming.',
+  ],
   components: [
     {
       title: 'On-device language model',
@@ -128,11 +136,10 @@ export const projects = [
       'Events and workshops with paid registration, QR check-in and PDF certificates',
       'bKash and SSLCommerz payments, finance reports and transaction tracking',
       'Video meetings via ZEGOCLOUD, notifications and email announcements',
-      'Deployed with Docker Compose behind Nginx (Let\'s Encrypt SSL) on an Azure VM',
+      'Was deployed with Docker Compose behind Nginx (Let\'s Encrypt SSL) on an Azure VM (no longer live)',
     ],
     stack: ['React', 'Node.js', 'Express', 'MongoDB', 'Docker', 'Nginx', 'Azure'],
     github: 'https://github.com/puHoraira/CSEDU_Nexus',
-    live: 'https://nexus.farefin.com',
   },
   {
     slug: 'travelheaven',
@@ -202,7 +209,7 @@ export const education = [
   {
     school: 'University of Dhaka',
     degree: 'B.Sc. in Computer Science & Engineering',
-    period: 'Aug 2021 – Jan 2027 (expected)',
+    period: 'Aug 2022 – Jan 2027 (expected)',
     detail: 'CGPA 3.80 / 4.00 (up to 3rd year, 2nd semester)',
   },
   {
@@ -221,19 +228,37 @@ export const education = [
 
 export const skills = [
   { group: 'Languages', items: ['C', 'C++', 'Java', 'Python', 'JavaScript', 'Dart'] },
-  { group: 'Web & backend', items: ['React', 'Node.js', 'Express', 'HTML', 'CSS'] },
-  { group: 'Databases', items: ['MongoDB', 'MySQL', 'Oracle SQL', 'Firebase'] },
-  { group: 'Cloud & tools', items: ['Azure', 'Docker', 'Nginx', 'Git', 'Linux', 'Android Studio'] },
   {
-    group: 'AI & embedded',
-    items: ['Machine learning', 'YOLO object detection', 'Jetson Nano', 'Microcontrollers', 'UAV systems'],
+    group: 'Embedded & hardware',
+    items: [
+      'ESP32',
+      'STM32F446RE',
+      'Jetson Nano (4 GB)',
+      'Jetson Orin NX (8 GB)',
+      'Arducam ToF camera',
+      'Seeed reCamera 2002 (64 GB)',
+    ],
+  },
+  {
+    group: 'UAV systems',
+    items: ['PX4 Autopilot', 'MAVLink / MAVSDK', 'PX4 SITL + Gazebo', 'QGroundControl'],
+  },
+  {
+    group: 'AI & ML',
+    items: ['Machine learning', 'Local LLMs on edge', 'LoRA fine-tuning', 'Knowledge distillation', 'YOLO'],
+  },
+  { group: 'Web & backend', items: ['React', 'Node.js', 'Express', 'FastAPI', 'HTML', 'CSS'] },
+  {
+    group: 'Databases & tools',
+    items: ['MongoDB', 'MySQL', 'Oracle SQL', 'Firebase', 'Git', 'GitHub', 'Linux', 'Android Studio'],
   },
 ];
 
 export const interests = [
-  'Software engineering',
-  'Artificial intelligence',
-  'Machine learning',
+  'UAV systems',
   'Embedded systems',
+  'Edge AI',
+  'Swarm robotics',
+  'Autonomous navigation',
 ];
 

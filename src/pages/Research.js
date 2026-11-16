@@ -49,7 +49,7 @@ const Research = () => {
             <a href={thesis.supervisor.url} target="_blank" rel="noopener noreferrer" className="text-link">
               {thesis.supervisor.name}
             </a>
-            , {thesis.supervisor.title}
+            , {thesis.supervisor.title}. Part of the {thesis.group}.
           </p>
           <p>{thesis.summary}</p>
 
@@ -61,6 +61,13 @@ const Research = () => {
               </div>
             ))}
           </div>
+
+          <h4>Hardware and drone work</h4>
+          <ul className="bullets">
+            {thesis.hardware.map((h) => (
+              <li key={h}>{h}</li>
+            ))}
+          </ul>
 
           <p className="muted small">
             Target domains: {thesis.domains.join(' · ')}
