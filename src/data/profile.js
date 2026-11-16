@@ -15,7 +15,7 @@ export const profile = {
   phone: '+880 1751 777543',
   phoneHref: 'tel:+8801751777543',
   github: 'https://github.com/puHoraira',
-  linkedin: 'https://www.linkedin.com/in/abu-horaira-csedu/',
+  linkedin: 'https://www.linkedin.com/in/abu-horaira-csedu1/',
   cv: 'Abu_Horaira_CV.pdf',
   photo: 'pp1.png',
 };
