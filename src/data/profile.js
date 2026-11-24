@@ -210,7 +210,7 @@ export const education = [
     school: 'University of Dhaka',
     degree: 'B.Sc. in Computer Science & Engineering',
     period: 'Aug 2022 – Jan 2027 (expected)',
-    detail: 'CGPA 3.80 / 4.00 (up to 3rd year, 2nd semester)',
+    detail: 'CGPA 3.81 / 4.00 (up to 4th year, 1st semester)',
   },
   {
     school: 'Comilla Victoria Government College',
