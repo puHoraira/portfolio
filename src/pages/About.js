@@ -10,7 +10,15 @@ const About = () => (
         <h1>{profile.name}</h1>
         {profile.intro.map((p) => (
           <p key={p.slice(0, 20)} className="lead">
-            {p}
+            {p.split(/(URAN)/g).map((part, index) =>
+              part === 'URAN' ? (
+                <a key={index} href={profile.uran} target="_blank" rel="noopener noreferrer">
+                  {part}
+                </a>
+              ) : (
+                part
+              )
+            )}
           </p>
         ))}
         <p className="muted">

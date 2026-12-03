@@ -14,6 +14,7 @@ export const profile = {
   email: 'mdabu-2021911202@cs.du.ac.bd',
   phone: '+880 1751 777543',
   phoneHref: 'tel:+8801751777543',
+  uran: 'https://uran.du.ac.bd/#/',
   github: 'https://github.com/puHoraira',
   linkedin: 'https://www.linkedin.com/in/abu-horaira-csedu1/',
   cv: 'Abu_Horaira_CV.pdf',
