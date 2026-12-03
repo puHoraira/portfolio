@@ -177,6 +177,13 @@ main:focus {
   max-width: 68ch;
 }
 
+.about-intro .lead a {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 /* ---------- Header ---------- */
 .site-header {
   position: sticky;

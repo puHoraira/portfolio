@@ -8,7 +8,7 @@ export const profile = {
     'I build drones and research on-device AI that flies them, alongside full-stack software.',
   intro: [
     'I am a final-year Computer Science & Engineering student at the University of Dhaka. Most of my work sits between two areas: autonomous drones with AI that runs on small edge hardware, and practical software for real organisations.',
-    'Right now I am working on my undergraduate thesis on an agentic AI framework that lets a drone carry out missions from natural-language commands, fully on-device. I am a member of URAN (UAV Research and Autonomous Navigation), the research group of Dr. Mosaddek Hossain Kamal Tushar.',
+    'Right now I am working on my undergraduate thesis on an agentic AI framework that lets a drone carry out missions from natural-language commands, fully on-device. I am a founding member of URAN (UAV Research and Autonomous Navigation), the research group of Dr. Mosaddek Hossain Kamal Tushar.',
   ],
   location: 'Dhaka, Bangladesh',
   email: 'mdabu-2021911202@cs.du.ac.bd',
